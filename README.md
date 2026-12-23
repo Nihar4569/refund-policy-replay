@@ -2,7 +2,7 @@
 
 A Skill Ville Season 17 extension of [Agent-Ready Data Prep](https://github.com/AbiramiSukumaran/project-02-knowledge-catalog-semantics). The original lab uses Google Cloud Knowledge Catalog to ground a revenue query in business definitions. This project adds a release check for the next policy change. It runs the same order and refund history against a stale policy and the policy in force at purchase, then checks each order against independently specified expectations.
 
-The [challenge article](https://sites.google.com/view/nihar-sahu-skill-ville/home) includes the BigQuery Sandbox comparison query and the observed results.
+The [Skill Ville lab write-up](docs/skill-ville-lab.md) records the full Knowledge Catalog run and how to reproduce the extension. The [technical article](https://sites.google.com/view/nihar-sahu-skill-ville/home) includes the BigQuery Sandbox query and observed results.
 
 ## Run the replay
 
